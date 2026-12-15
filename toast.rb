@@ -5,12 +5,12 @@
 class Toast < Formula
   desc "In-terminal IDE for quick file edits"
   homepage "https://github.com/paradise-runner/toast"
-  version "0.15.2"
+  version "0.16.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/paradise-runner/toast/releases/download/v0.15.2/toast-darwin-arm64.zip"
-      sha256 "00d2dad48d2e238a1a4648ac52b90593f82422d3e9181e80a241f003fa5e3524"
+      url "https://github.com/paradise-runner/toast/releases/download/v0.16.0/toast-darwin-arm64.zip"
+      sha256 "6abe2ac6654a276f0d4943ef42c6b978cfed55efdd8193750c221650f7329787"
 
       def install
         bin.install "toast-darwin-arm64" => "toast"
@@ -41,11 +41,11 @@ class Toast < Formula
   # the matching binary name, so arm64 never receives the amd64 build.
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/paradise-runner/toast/releases/download/v0.15.2/toast-linux-arm64.zip"
-      sha256 "f75d5a868fd3b28fb793b8481ce7e6d1fc7c8cc19107a65b1c249bdf837b21b2"
+      url "https://github.com/paradise-runner/toast/releases/download/v0.16.0/toast-linux-arm64.zip"
+      sha256 "ecc53b5ddcd0eb41a92e31a91233eb1c005331430a0858257eb714616e167ba7"
     else
-      url "https://github.com/paradise-runner/toast/releases/download/v0.15.2/toast-linux-amd64.zip"
-      sha256 "a7fcf7917c31f294bb80cfb5fd32e0a96a98213974354267588ff2d9236f5db0"
+      url "https://github.com/paradise-runner/toast/releases/download/v0.16.0/toast-linux-amd64.zip"
+      sha256 "47406ff8514c8f1e5ba3266adc8d710a9f68bcb5708762564381a18dabc95ac8"
     end
 
     def install
